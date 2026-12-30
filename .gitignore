@@ -1,0 +1,13 @@
+.pio/
+.vscode/
+build/
+.DS_Store
+.env*
+*.bin
+*.part
+*.elf
+*.pem
+*.key
+*.log
+*.ppm
+__pycache__/
